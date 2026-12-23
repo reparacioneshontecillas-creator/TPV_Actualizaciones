@@ -1,6 +1,1 @@
-{
-  "version": "7.9.2",
-  "file": "TPV-Hontecillas.exe",
-  "sha256": "75fb86450ce6904f58c541dac09a8d1518caa055fd50d809bdeafdca5b8c9cf1",
-  "notas": "Ajustes con menos secciones (VERI*FACTU aparte) y factura con logo grande al lado de los datos, sin fondo de color."
-}
+{"version":"7.10.0","file":"TPV-Hontecillas.exe","sha256":"fde821c2e5f8fc76b33274c965055fdaf838712a72c763f59661453c3f012a3d","notas":"Ajustes estilo Windows, etiquetas mas grandes, cabecera de factura con margen, ticket visible, sin borrar registro."}
