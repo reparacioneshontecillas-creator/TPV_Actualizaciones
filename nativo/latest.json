@@ -1,6 +1,6 @@
 {
-  "version": "7.8.3",
+  "version": "7.8.4",
   "file": "TPV-Hontecillas.exe",
-  "sha256": "3235ebddbdf39b2e28fbbcff16551e54bbc26bd7db8e0fba0850d0c2cec34c1c",
-  "notas": "Prueba de actualización automática desde GitHub."
+  "sha256": "bc11548b4b95e8d47ce4f265aeff3f488333770f431cbefd14bd8411880c6f8f",
+  "notas": "Al arrancar o cerrar sesion, aparece primero el usuario cajero y queda seleccionado."
 }
