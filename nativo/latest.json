@@ -1,6 +1,6 @@
 {
-  "version": "7.8.5",
+  "version": "7.8.6",
   "file": "TPV-Hontecillas.exe",
-  "sha256": "17f1100062257da1d43fd9b520ef6edeac3c06088661f579793918d612f1dc35",
-  "notas": "Al abrir el programa entra directamente en Caja con el cajero sin clave. Con Salir se vuelve a la pantalla de inicio de sesion."
+  "sha256": "52398ab55447cd56ca47dec3cc3c4b895f290d8fe1b227a3ac30f39a96b539d1",
+  "notas": "Teclado numerico del inicio: Borrar y Iniciar a la derecha. Fondo del inicio de sesion a elegir en Ajustes > Apariencia."
 }
