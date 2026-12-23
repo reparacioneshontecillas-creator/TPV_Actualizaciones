@@ -1,6 +1,6 @@
 {
-  "version": "7.8.4",
+  "version": "7.8.5",
   "file": "TPV-Hontecillas.exe",
-  "sha256": "bc11548b4b95e8d47ce4f265aeff3f488333770f431cbefd14bd8411880c6f8f",
-  "notas": "Al arrancar o cerrar sesion, aparece primero el usuario cajero y queda seleccionado."
+  "sha256": "17f1100062257da1d43fd9b520ef6edeac3c06088661f579793918d612f1dc35",
+  "notas": "Al abrir el programa entra directamente en Caja con el cajero sin clave. Con Salir se vuelve a la pantalla de inicio de sesion."
 }
