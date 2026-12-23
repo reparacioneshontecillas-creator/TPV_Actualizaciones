@@ -1,6 +1,6 @@
 {
-  "version": "7.9.0",
+  "version": "7.9.1",
   "file": "TPV-Hontecillas.exe",
-  "sha256": "d34026f5cacfacb8701fe3924966cd5cddec93bb184d6291042628bfe1240c03",
-  "notas": "Nuevo: Ajustes > Arranque y pantalla (entrar solo con un usuario, abrir con Windows, pantalla completa) y boton Apagar."
+  "sha256": "bf63dfb20054f35a169c2cb397e5505cc9641aa962194a0f9f12bb6c5d1c730c",
+  "notas": "Botones de la barra superior mas grandes y boton Apagar separado a la derecha."
 }
