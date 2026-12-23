@@ -1,1 +1,1 @@
-{"version":"7.13.0","file":"TPV-Hontecillas.exe","sha256":"fc249ccdc3a13079d67bb05d19f1070617223396a0491d7d3705268b41d80fb5","notas":"Carpetas automaticas en Documentos con facturas en PDF por trimestre y copias de seguridad automaticas."}
+{"version":"7.13.1","file":"TPV-Hontecillas.exe","sha256":"42348758e900b54700e445d941d95bd5f2167cb5bdf0ed487ea79b767b8c79fc","notas":"Copias automaticas sin contrasena por defecto, con opcion de cifrarlas."}
