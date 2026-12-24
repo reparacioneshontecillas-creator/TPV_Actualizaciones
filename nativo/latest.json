@@ -1,1 +1,1 @@
-{"version":"7.14.2","file":"TPV-Hontecillas.exe","sha256":"c9ee234e7892a737448474841e540345912357decb8fb025e378d83266940a03","notas":"Impresion por el metodo clasico de Windows (corrige tickets que no salen)."}
+{"version":"7.14.3","file":"TPV-Hontecillas.exe","sha256":"25413499008092076c547e4235d35eebe1bfce5b04534ad7dcc96cc80ed12057","notas":"Impresion: sin hojas en blanco, factura A4 ajustada a la hoja."}
