@@ -1,1 +1,1 @@
-{"version":"7.14.1","file":"TPV-Hontecillas.exe","sha256":"979fda2badcf996253f879ea604631813327514961781706c7e95aad1941fb45","notas":"Corrige el error al imprimir (PrintCapabilities)."}
+{"version":"7.14.2","file":"TPV-Hontecillas.exe","sha256":"c9ee234e7892a737448474841e540345912357decb8fb025e378d83266940a03","notas":"Impresion por el metodo clasico de Windows (corrige tickets que no salen)."}
