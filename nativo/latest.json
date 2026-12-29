@@ -1,1 +1,1 @@
-{"version":"7.18.0","file":"TPV-Hontecillas.exe","sha256":"00e87c679db22b1eb2712e7741c9ed1005393ee46776df25ca2b485f23682df8","notas":"Panel web: boton Entrar al TPV (caja, historial, clientes)."}
+{"version":"7.19.0","file":"TPV-Hontecillas.exe","sha256":"66144a72723f09a8fe81d3d11559ce9821bd99c692e93c6da36ddd1e373aed70","notas":"Panel web: certificado seguro de Let's Encrypt con DuckDNS (sin aviso de sitio no seguro)."}
