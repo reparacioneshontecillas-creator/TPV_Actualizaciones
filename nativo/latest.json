@@ -1,1 +1,6 @@
-{"version":"7.19.0","file":"TPV-Hontecillas.exe","sha256":"66144a72723f09a8fe81d3d11559ce9821bd99c692e93c6da36ddd1e373aed70","notas":"Panel web: certificado seguro de Let's Encrypt con DuckDNS (sin aviso de sitio no seguro)."}
+{
+ "version": "7.20.0",
+ "file": "TPV-Hontecillas.exe",
+ "sha256": "2a2aca254c5e2e4bdeea2aed4fcaad1c99c3b82697046d255097e697e0ba2884",
+ "notas": "Nuevo: devoluciones con factura rectificativa, resumen trimestral para el gestor (Excel), reparaciones (resguardo, aviso, cobro), existencias, nº de serie y garantía, importar productos desde Excel/CSV y diagnóstico en Ajustes."
+}
