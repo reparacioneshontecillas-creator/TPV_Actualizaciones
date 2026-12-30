@@ -1,6 +1,6 @@
 {
- "version": "7.20.0",
+ "version": "7.21.0",
  "file": "TPV-Hontecillas.exe",
- "sha256": "2a2aca254c5e2e4bdeea2aed4fcaad1c99c3b82697046d255097e697e0ba2884",
- "notas": "Nuevo: devoluciones con factura rectificativa, resumen trimestral para el gestor (Excel), reparaciones (resguardo, aviso, cobro), existencias, nº de serie y garantía, importar productos desde Excel/CSV y diagnóstico en Ajustes."
+ "sha256": "767a77d994e5d23826d6f993ca92aa27f51e9a2bf64bf51a47002411a103f59f",
+ "notas": "Avisos de reparación por WhatsApp, Gmail, correo o SMS (se abre el mensaje ya escrito). Se elimina el panel web."
 }
